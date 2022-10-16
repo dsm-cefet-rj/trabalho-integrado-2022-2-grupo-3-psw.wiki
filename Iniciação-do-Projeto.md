@@ -73,7 +73,72 @@ Como recursos disponíveis para a realização do projeto Deep Sleep teremos:
 
 Deep Sleep é um software com o objetivo de auxiliar na compra de colchões, travesseiros, roupas de cama e outros objetos a fim de melhorar a qualidade do sono dos clientes, por meio de um quiz, o qual irá gerar sugestões de produtos que se adaptem da melhor maneira possível, as necessidade do cliente.
 
+## Ticket Médio ≅ 56,44
+12.000.000.000(Estimativa de vendas de colchão 2022) / 212.600.000(Pop. do BR) ≅ 56,44
 
+## Valor Presente Líquido
+![VPL](https://i.imgur.com/gB4eooz.png)
+
+**Despesas:**
+
+**ano 0:**
+
+**18.000 x 2(Anúncio Facebook e Google) + 3.060 x 4 x 12(Salário desenvolvedores) + 958,80(Hospedagem VPS) = 184.838,90**
+
+**ano 1:**
+
+**18.000 x 2(Anúncio Facebook e Google) + 3060 x 12(Salário dev full stack) + 958,80(Hospedagem) = 73.678,90**
+
+**ano 2: 18.000(Anúncio Facebook) + 19.800(Anúncio Google) + 3060 x 12(Salário dev full stack) + 958,80(Hospedagem) = 75.478,80**
+
+**receita ano 1:**
+
+**(2 cliques de conversão diária do Facebook x ticket médio(56,44) x 360 dias) + (6 cliques de conversão diária do Google x ticket médio(56,44) x 360)  = 162.547,20**
+
+**receita ano 2:**
+
+**(2 cliques de conversão diária do Facebook x ticket médio(56,44) x 360 dias) + (7 cliques de conversão diária do Google x ticket médio(56,44) x 360)  = 182.865,60**
+
+## Período de retorno
+
+O período de retorno se dará pelo valor do investimento inicial sobre o lucro médio mensal.
+
+**PR= R$ R$ 184.838,90/R$ 7.405,69 = 24,95 meses**
+
+## Fluxo de Caixa
+![Fluxo de Caixa](https://i.imgur.com/UXu4FLt.png)
+
+## Índice Benefício-Custo
+
+Segundo os cálculos do índice Benefício-Custo, abaixo:
+**VPL ÷ Investimento Inicial = 10.036,22   ÷   184.838,90 = 0,05429**
+Chegamos a conclusão de que o Índice Benefício-Custo é de aproximadamente **0,05429.**
+
+## Benefícios
+
+Entre os benefícios estão:
+
+- A facilidade de achar produtos de qualidade com preços baixos.
+
+- Uma pesquisa personalizada para os clientes que não tem conhecimento dos produtos para o sono.
+
+- Fomentação de empregos diretos como os empregos gerados para o projeto e a fomentação de empregos nas parcerias do Deep Sleep como as entregadoras e as fábricas de produtos para o sono.
+
+- Maior disponibilidade de horário para venda.
+
+## Riscos:
+
+Entre os riscos do negócio, temos:
+
+- Concorrência com o próprio nicho e com grandes e-commerces.
+
+- Segurança dos dados de usuários.
+
+- Dificuldade de engajamento novos clientes
+
+- Problemas com a empresa que presta serviço de hospedagem do site.
+
+- Consumidores costumam demorar muito tempo para renovar esse tipo de produto.
 
 
 
