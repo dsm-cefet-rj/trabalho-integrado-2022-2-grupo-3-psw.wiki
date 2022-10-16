@@ -48,7 +48,16 @@ Além disso, por conta da crise econômica causada pelo covid, o preço dos insu
 Como recursos disponíveis para a realização do projeto Deep Sleep teremos:
 
 - Equipe de desenvolvimento
+    - Ana Luiza Ventapane
+    - Ana Beatriz Bento
+    - Vinicius Alves
+    - Daniel Pedro de Paula
 - Equipe de gerência
+    - Filipe Serra Velasco
+    - Gabriel Costa de Almeida
+    - Gilmar Santos Neto
+    - Rafael Pereira Barros
+    - Roger Chahoud Domingos
 - Computadores
 - Internet
 - Github para controle de versionamento 
